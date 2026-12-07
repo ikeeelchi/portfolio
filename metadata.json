@@ -1,0 +1,6 @@
+{
+  "name": "IKEE",
+  "description": "Avant-Garde Fashion Event Production, Brand Strategy & Global Communication by Ikrame El Barbouchi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

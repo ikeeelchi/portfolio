@@ -1,0 +1,312 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IKEE — Avant-Garde Fashion Production &amp; Brand Strategy</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="a051da71aa32d118===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'obsidian-black': '#050608',
+        'slate-charcoal': '#141518',
+        'slate-steel': '#5E5E60',
+        'metallic-chrome': '#A8A9AD',
+        'chrome-highlight': '#E2E2E6',
+        'off-white': '#F5F5F7',
+        'text-muted': '#9A9B9F',
+        'surface': '#050608',
+        'on-surface': '#F5F5F7',
+        'on-surface-variant': '#9A9B9F',
+        'surface-container': '#141518',
+        'surface-container-high': '#1E2024',
+        'primary': '#A8A9AD',
+        'on-primary': '#050608',
+        'secondary': '#5E5E60',
+        'on-secondary': '#F5F5F7',
+        'outline': '#A8A9AD',
+        'outline-variant': '#2E3034',
+        'error': '#FF897D',
+        'on-error': '#410002',
+      },
+      borderRadius: {
+        'none': '0px',
+        'DEFAULT': '0px',
+        'sm': '2px',
+        'md': '2px',
+        'lg': '4px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '64px',
+        'section-lg': '112px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Syne"', 'sans-serif'],
+        'headline': ['"Syne"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-1px', fontWeight: '800' }],
+        'display-md': ['48px', { lineHeight: '52px', letterSpacing: '-1.5px', fontWeight: '800' }],
+        'display-md-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-1px', fontWeight: '800' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '28px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '300' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '16px', letterSpacing: '1.5px', fontWeight: '600' }],
+        'label-md': ['11px', { lineHeight: '16px', letterSpacing: '2px', fontWeight: '500' }],
+        'label-sm': ['10px', { lineHeight: '14px', letterSpacing: '2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'surface-enter': '450ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600&amp;family=Syne:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- STICKY TOP NAVIGATION -->
+    <header class="sticky top-0 z-50 bg-surface border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="../home/Home.html" class="flex items-center gap-gutter-sm group">
+          <span class="font-headline text-headline-md uppercase tracking-tight text-on-surface" data-design-text-token="headline-md">IKEE</span>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="../home/Home.html" aria-current="page" class="font-label text-label-lg uppercase text-on-surface border-b border-outline pb-1">
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="../about/About.html" class="font-label text-label-lg uppercase text-on-surface-variant hover:text-on-surface transition-colors duration-state-change pb-1">
+            <span data-design-text-token="label-lg">About</span>
+          </a>
+          <a href="../services/Services.html" class="font-label text-label-lg uppercase text-on-surface-variant hover:text-on-surface transition-colors duration-state-change pb-1">
+            <span data-design-text-token="label-lg">Services</span>
+          </a>
+          <a href="../contact/Contact.html" class="font-label text-label-lg uppercase text-on-surface-variant hover:text-on-surface transition-colors duration-state-change pb-1">
+            <span data-design-text-token="label-lg">Contact</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-md">
+          <!-- COMPONENT: button-nav-cta -->
+          <a href="../contact/Contact.html" data-component-id="button-nav-cta" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center bg-transparent text-on-surface border border-outline px-gutter-lg py-gutter-sm uppercase transition-colors duration-state-change ease-state-change hover:bg-surface-container focus-visible:outline focus-visible:outline-1 focus-visible:outline-offset-2 focus-visible:outline-outline whitespace-nowrap">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase">Book A Call</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- 1. HERO SECTION (100vh) -->
+      <section class="relative min-h-screen bg-surface flex items-end lg:items-center overflow-hidden border-b border-outline-variant">
+        <!-- Full-bleed dark fashion runway video on top of black background -->
+        <video autoplay loop muted playsinline preload="auto" src="../../uploads/ikrame-hero-image-623821.mp4" class="absolute inset-0 z-10 w-full h-full object-cover">
+          <source src="../../uploads/ikrame-hero-image-623821.mp4" type="video/mp4">
+        </video>
+
+        <div class="relative z-20 max-w-7xl mx-auto w-full px-gutter-lg lg:px-page-margin py-section-sm lg:py-section-lg">
+          <div class="max-w-4xl flex flex-col gap-gutter-lg">
+            <p class="font-label text-label-md uppercase text-chrome-highlight" data-design-text-token="label-md">
+              IKEE — PARIS • DUBAI • NEW YORK • SYDNEY
+            </p>
+            <h1 class="font-headline text-display-lg-mobile lg:text-display-lg uppercase text-on-surface text-balance" data-design-text-token="display-lg">IKEE el barbouchi</h1>
+            <p class="font-body text-body-lg text-on-surface-variant max-w-2xl text-pretty" data-design-text-token="body-lg">
+              Freelance Fashion Event Production, Brand Strategy &amp; Global Communication by Ikrame El Barbouchi.
+            </p>
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+              <!-- COMPONENT: button-primary -->
+              <a href="../contact/Contact.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center bg-primary text-on-primary border border-primary px-gutter-xl py-gutter-md uppercase transition-colors duration-state-change ease-state-change hover:bg-chrome-highlight focus-visible:outline focus-visible:outline-1 focus-visible:outline-offset-2 focus-visible:outline-outline">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase">Start A Project</span>
+              </a>
+
+              <!-- COMPONENT: button-secondary -->
+              <a href="../about/About.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center bg-transparent text-on-surface border border-outline px-gutter-xl py-gutter-md uppercase transition-colors duration-state-change ease-state-change hover:bg-surface-container focus-visible:outline focus-visible:outline-1 focus-visible:outline-offset-2 focus-visible:outline-outline">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase">Explore Journey</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. THE PROBLEM SECTION -->
+      <section class="border-b border-outline-variant py-section-sm lg:py-section-lg">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div class="lg:col-span-4">
+            <p class="font-label text-label-md uppercase text-primary" data-design-text-token="label-md">
+              THE CHALLENGE
+            </p>
+          </div>
+          <div class="lg:col-span-8 flex flex-col gap-gutter-lg">
+            <h2 class="font-headline text-display-md-mobile lg:text-display-md uppercase text-on-surface text-balance" data-design-text-token="display-md">
+              GREAT COLLECTIONS FAIL WITHOUT CULTURAL IMPACT.
+            </h2>
+            <p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+              In an oversaturated fashion landscape, traditional runways and fragmented communication go unnoticed. Emerging houses and luxury brands need cohesive storytelling that bridges backstage precision with front-row emotion.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. THE SOLUTION SECTION -->
+      <section class="bg-surface-container border-b border-outline-variant py-section-sm lg:py-section-lg">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin flex flex-col gap-section-sm">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+            <div class="lg:col-span-4">
+              <p class="font-label text-label-md uppercase text-primary" data-design-text-token="label-md">
+                THE IKEE APPROACH
+              </p>
+            </div>
+            <div class="lg:col-span-8 flex flex-col gap-gutter-lg">
+              <h2 class="font-headline text-display-md-mobile lg:text-display-md uppercase text-on-surface text-balance" data-design-text-token="display-md">
+                END-TO-END CREATIVE PRODUCTION &amp; BRAND STRATEGY.
+              </h2>
+              <p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+                From high-stakes casting and runway logistics to international brand positioning and AI-enhanced workflows, IKEE transforms creative visions into unforgettable global moments.
+              </p>
+            </div>
+          </div>
+
+          <!-- 3 Feature Pillars -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface border border-outline p-gutter-xl flex flex-col justify-between gap-gutter-xl h-full">
+              <header class="flex flex-col gap-gutter-sm">
+                <p data-design-text-token="label-md" class="font-label text-label-md uppercase text-primary">01 / RUNWAY &amp; EVENT PRODUCTION</p>
+              </header>
+              <div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                  Casting direction, backstage logistics, and VIP front-of-house execution.
+                </p>
+              </div>
+            </article>
+
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface border border-outline p-gutter-xl flex flex-col justify-between gap-gutter-xl h-full">
+              <header class="flex flex-col gap-gutter-sm">
+                <p data-design-text-token="label-md" class="font-label text-label-md uppercase text-primary">02 / GLOBAL BRAND STRATEGY</p>
+              </header>
+              <div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                  Cross-cultural positioning and market expansion across Europe, Middle East, US, and APAC.
+                </p>
+              </div>
+            </article>
+
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface border border-outline p-gutter-xl flex flex-col justify-between gap-gutter-xl h-full">
+              <header class="flex flex-col gap-gutter-sm">
+                <p data-design-text-token="label-md" class="font-label text-label-md uppercase text-primary">03 / AI-DRIVEN COMMUNICATION</p>
+              </header>
+              <div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                  360° campaigns and AI-optimized creative workflows for modern luxury houses.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. PROOF & KEY METRICS SECTION -->
+      <section class="border-b border-outline-variant py-section-sm lg:py-section-lg">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin">
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 border-t border-l border-outline-variant">
+            <div class="border-r border-b border-outline-variant p-gutter-xl flex flex-col gap-gutter-md">
+              <span class="font-headline text-display-md-mobile lg:text-display-md uppercase text-on-surface tabular-nums" data-design-text-token="display-md">2,000+</span>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                Models &amp; talents prospected globally (1,686 casting attendees)
+              </p>
+            </div>
+            <div class="border-r border-b border-outline-variant p-gutter-xl flex flex-col gap-gutter-md">
+              <span class="font-headline text-display-md-mobile lg:text-display-md uppercase text-on-surface tabular-nums" data-design-text-token="display-md">5 HUBS</span>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                International footprint: Paris, Dubai, New York, Sydney &amp; Algiers
+              </p>
+            </div>
+            <div class="border-r border-b border-outline-variant p-gutter-xl flex flex-col gap-gutter-md">
+              <span class="font-headline text-display-md-mobile lg:text-display-md uppercase text-on-surface" data-design-text-token="display-md">LUXURY</span>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                Casting management &amp; coordination for Prada Kids &amp; Balmain Men
+              </p>
+            </div>
+            <div class="border-r border-b border-outline-variant p-gutter-xl flex flex-col gap-gutter-md">
+              <span class="font-headline text-display-md-mobile lg:text-display-md uppercase text-on-surface tabular-nums" data-design-text-token="display-md">100+</span>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                VIP guests &amp; stakeholders coordinated across high-level international events
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. FINAL CTA BANNER -->
+      <section class="relative overflow-hidden py-section-lg border-b border-outline-variant">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDotap0CCGMA35my79b5c6Nf1wLljq9zJrK6YwK3_7Fm63HJwuvC8U9zFBO2cMEdgTlJqUTOBbEKtkl5RUSbZOwcc-xuIRvjwa1SqVoS7_cYuIytQgnHauE0T3E9PHgTZz4kTGMIRT9XmPndv8vAIOTJIgAmDWEis91q33Et16LFLaPHjT-ngHI2Ggqy9gbFqlhb45l_t-W3-4Na9W996qfC8itPWM-O5qSjseqfNdxW2n7RcTPTcnTCNQ" alt="IKEE metallic chrome emblem in gothic cathedral" class="absolute inset-0 w-full h-full object-cover opacity-30" data-stitch-original-src="a07e68dd6f0c3d16===../../uploads/ikee-chrome-dans-la-cathe-drale-gothique-16ac24.png">
+        <div class="absolute inset-0 bg-surface/70"></div>
+        <div class="relative z-10 max-w-7xl mx-auto px-gutter-lg lg:px-page-margin flex flex-col items-start lg:items-center lg:text-center gap-gutter-xl">
+          <h2 class="font-headline text-display-md-mobile lg:text-display-md uppercase text-on-surface max-w-3xl text-balance" data-design-text-token="display-md">
+            LET’S CREATE EXPERIENCES TOGETHER.
+          </h2>
+          <!-- COMPONENT: button-primary -->
+          <a href="../contact/Contact.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center bg-primary text-on-primary border border-primary px-gutter-xl py-gutter-md uppercase transition-colors duration-state-change ease-state-change hover:bg-chrome-highlight focus-visible:outline focus-visible:outline-1 focus-visible:outline-offset-2 focus-visible:outline-outline">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase">Get In Touch</span>
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- GLOBAL FOOTER -->
+    <footer class="bg-surface py-gutter-xl border-t border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-md">
+        <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+          IKEE © 2026 — Ikrame El Barbouchi
+        </p>
+        <p class="font-label text-label-md uppercase text-primary" data-design-text-token="label-md">
+          Paris • Dubai • New York • Sydney
+        </p>
+        <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+          elbarbouchikrame@gmail.com | +33 7 68 57 30 68
+        </p>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>
